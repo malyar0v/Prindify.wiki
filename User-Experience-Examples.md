@@ -9,7 +9,7 @@ Gender: male
 
 Age: 32
 
-Education: university
+Education: bachelor degree in university
 
 Place of living: Tallinn
 
@@ -46,7 +46,7 @@ Gender: female
 
 Age: 23
 
-Education: school
+Education: student of university
 
 Place of living: Tartu
 
@@ -57,7 +57,7 @@ Other
 
 Her needs: 1 T-shirt
 
-He is used to: first experience of ordering in Internet
+She is used to: has good feelings after order
 
 Price expectations: normal price according to a good quality
 
@@ -79,30 +79,28 @@ Data
 
 Gender: male
 
-Age: 32
+Age: 14
 
-Education: university
+Education: schoolar
 
-Place of living: Tallinn
+Place of living: Pärnu
 
-Status: married, no children
+Status: -
 
 Other
 -------
 
-His needs: 5 T-shirts
+His needs: 10 T-shirts for basketball team
 
-He is used to: he mostly buys from e-shops
+He is used to: 
 
-Price expectations: mostly likes cheap things
+Price expectations: 
 
-Fears: fears that he could be scammed
+Fears: 
 
 Service expectations:
 --------
 
-Big choice of products and products of own design could be ordered
 
-Expects to spend no more than ~5 minutes on the website
 
 -------
