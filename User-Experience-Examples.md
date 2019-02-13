@@ -7,7 +7,7 @@ Data
 
 Gender: male
 
-Age: 30-40
+Age: 32
 
 Education: university
 
@@ -37,35 +37,33 @@ Expects to spend no more than ~5 minutes on the website
 
 # User 2:
 
-Owner of a firm who wants to gift T-shirts with the logo of his firm to his employees.
+Usual student who wants to make a gift for his boyfriend on Valentine's Day
 
 Data
 -------
 
-Gender: male
+Gender: female
 
-Age: 30-40
+Age: 23
 
-Education: university
+Education: school
 
-Place of living: Tallinn
+Place of living: Tartu
 
-Status: married, no children
+Status: in relationship
 
 Other
 -------
 
-His needs: 5 T-shirts
+Her needs: 1 T-shirt
 
-He is used to: he mostly buys from e-shops
+He is used to: first experience of ordering in Internet
 
-Price expectations: mostly likes cheap things
+Price expectations: normal price according to a good quality
 
-Fears: fears that he could be scammed
+Fears:fears that size of T-shirt will be small
 
 Service expectations:
 --------
 
-Big choice of products and products of own design could be ordered
-
-Expects to spend no more than ~5 minutes on the website
+Good variety of colors and models of jerseys
