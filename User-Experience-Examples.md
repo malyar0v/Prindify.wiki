@@ -1,34 +1,34 @@
-# Kasutaja 1:
+# User 1:
 
-Firma omanik kes tahab kingida T-särge oma firma logoga.
+Owner of a firm who wants to gift T-shirts with the logo of his firm to his employees.
 
-Andmed
+Data
 -------
 
-Sugu: mees
+Gender: male
 
-Vanus 30-40
+Age: 30-40
 
-Haridus: Kõrgem
+Education: university
 
-Elukoht: Tallinn
+Place of living: Tallinn
 
-Perek.status: vaba
+Status: married, no children
 
-Muud
+Other
 -------
 
-Tema vajadus: 5 T-särgid
+His needs: 5 T-shirts
 
-Ostuharjumised: pigem ostab veebist tooteid
+He is used to: he mostly buys from e-shops
 
-Hinnatase: pigem eelistab odavad tooteid
+Price expectations: mostly likes cheap things
 
-Hirmud: saab petta internetist ostes
+Fears: fears that he could be scammed
 
-Teenuse ootused:
+Service expectations:
 --------
 
-Tootevaates on suur valik ning võiks tellida oma designiga
+Big choice of products and products of own design could be ordered
 
-Kuni ostuni aeg ~5 minutit või vähem
+Expects to spend no more than ~5 minutes on the website
