@@ -14,6 +14,7 @@ SpringBoot + Vue.js
 - mock-up of UI
 - making sure the chosen stack works
 - getting started with back-end
+- getting started with UI
 
 # 2nd iteration 
 - add to cart
