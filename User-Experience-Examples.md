@@ -72,7 +72,7 @@ Good variety of colors and models of jerseys
 
 # User 3:
 
-Owner of a firm who wants to gift T-shirts with the logo of his firm to his employees.
+Small boy from a school. He is a team member of school basketball team there guys play together.
 
 Data
 -------
@@ -94,13 +94,48 @@ His needs: 10 T-shirts for basketball team
 
 He is used to: 
 
-Price expectations: 
+Price expectations: cheap as possible
 
-Fears: 
+Fears: no fears we want just look like a team
 
 Service expectations:
 --------
 
+We expect cheap price, best quality and friendly service
 
+-------
+
+# User 4:
+
+Girl from a 11th form who wants make a gift to her best friend because of their 5 years friendship celebration.
+
+Data
+-------
+
+Gender: female
+
+Age: 17
+
+Education: schoolar
+
+Place of living: Viljandi
+
+Status: in relationship
+
+Other
+-------
+
+One beautiful T-shirt with unique design.
+
+He is used to: 
+
+Price expectations: price is nothing. I am ready for everything for my best friend
+
+Fears: i hope that my friend will love it this gift
+
+Service expectations:
+--------
+
+Fast service, brilliant quality and small time preparation of order
 
 -------
