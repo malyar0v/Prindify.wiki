@@ -1,5 +1,3 @@
-NB! This is only a draft
------------------------------
 # PRINDIFY
 Merchandise shop with possibility of ordering your own prints to be done on T-shirts
 
