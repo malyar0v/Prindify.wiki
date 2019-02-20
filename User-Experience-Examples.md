@@ -139,3 +139,38 @@ Service expectations:
 Fast service, brilliant quality and small time preparation of order
 
 -------
+
+# User 5:
+
+Girl from a 11th form who wants make a gift to her best friend because of their 5 years friendship celebration.
+
+Data
+-------
+
+Gender: female
+
+Age: 67
+
+Education: finished university, retired now
+
+Place of living: Kuressaare
+
+Status: married
+
+Other
+-------
+
+T-shirts for all family members because of big family day-
+
+He is used to: 
+
+Price expectations: Because of the big order hope to get discount. Believe to get flexible price
+
+Fears: that sizes will be okey for everyone
+
+Service expectations:
+--------
+
+Hope to get full support because I am not good with using a computer, so I need some advice during the order
+
+-------
