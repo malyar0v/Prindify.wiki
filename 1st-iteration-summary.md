@@ -22,6 +22,11 @@ Who did what:
 - Pavel: front-end, wiki
 - Kostya: front-end, wiki, mock-up, organization/ideas
 
+What was not done:
+-
+- parts of UI
+- binding back-end and front-end
+
 Our plan for next iteration:
 -
 - finalize ordering/adding to cart
