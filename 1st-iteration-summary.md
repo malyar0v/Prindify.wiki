@@ -25,7 +25,7 @@ Who did what:
 Our plan for next iteration:
 -
 - finalize ordering/adding to cart
-- finish all main ui UI
+- finish all main UI
 - binding UI & back-end
 
 
