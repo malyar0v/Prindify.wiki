@@ -6,7 +6,16 @@
 5) kasutaja saab "Ostukorvist" kauba kustutada
 6) kasutaja saab valida kauba detaalid (suurus, kogus, materjal)
 
-+ testjuhtumid (test cases)
+# Testjuhtumid (test cases)
+
+1) kasutaja on "HOME" lehel
+2) kasutaja vajutab nuppu "VAATA"
+3) kasutaja näeb detaalset infot kauba kohta
+4) kasutaja vajutab nuppu "LISA KORVI"
+5) kasutaja läheb "SHOPPING CART" lehele
+6) kasutaja näeb kõik kaubad mida tema lisas
+7) kasutaja vajutab "Kustuta" nuppu 
+8) kasutaja ei näe kauba "SHOPPING CART" lehel
 
 # Mittefunktsionaalsed nõuet
 1) USABILITY. kodulehel on arusaadav struktuur, mida lihtne ja mugav kasutada
