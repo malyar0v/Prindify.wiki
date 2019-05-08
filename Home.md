@@ -1,4 +1,4 @@
-![Prindify](http://rgho.st/7jl6Jj5Q2/image.png)
+![Prindify](https://i.imgur.com/ftbYaSv.png)
 # PRINDIFY
 
 Merchandise shop with possibility of ordering your own prints to be done on T-shirts
