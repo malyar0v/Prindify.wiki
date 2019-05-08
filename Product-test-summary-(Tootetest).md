@@ -2,6 +2,8 @@
 
 We opted to use Hotjar to test usability, UX and user behavior in general.
 
+As the data changes constantly this page will be updated over time.
+
 Here is some data:
 
 # Cursor movement heatmap
