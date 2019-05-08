@@ -1,6 +1,6 @@
 # PRINDIFY
-
 ![Prindify](http://rgho.st/7jl6Jj5Q2/image.png)
+
 Merchandise shop with possibility of ordering your own prints to be done on T-shirts
 
 [Mock-up](https://preview.uxpin.com/54ac3032011c72800ce56b91329a0b25876ac431#/pages/104177252?mode=cvhidm)
